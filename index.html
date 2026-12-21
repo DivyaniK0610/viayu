@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -14,29 +15,34 @@
   <link rel="manifest" href="images/fav/site.webmanifest" />
 
   <meta name="title" content="Dr. Ayushi weds Dr. Vivek | Wedding Invitation (#Vivayu)" />
-  <meta name="description" content="With the heavenly blessings of our elders, join us on 16–18 January 2027 at Dream Garden Lawn, Tiroda, Gondia to celebrate the wedding of Dr. Ayushi & Dr. Vivek (#Vivayu)." />
+  <meta name="description"
+    content="With the heavenly blessings of our elders, join us on 16–18 January 2027 at Dream Garden Lawn, Tiroda, Gondia to celebrate the wedding of Dr. Ayushi & Dr. Vivek (#Vivayu)." />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Dr. Ayushi &amp; Dr. Vivek | #Vivayu" />
-  <meta property="og:url" content="https://viayu.vercel.app/" />
+  <meta property="og:url" content="https://vercel.com/viayu/vivayu" />
   <meta property="og:title" content="Dr. Ayushi weds Dr. Vivek | Wedding Invitation (#Vivayu)" />
-  <meta property="og:description" content="Join us on 16–18 January 2027 at Dream Garden Lawn, Gondia Road, Tiroda to celebrate the wedding of Dr. Ayushi &amp; Dr. Vivek." />
-  <meta property="og:image" content="https://viayu.vercel.app/images/social-preview.jpg" />
-  <meta property="og:image:secure_url" content="https://viayu.vercel.app/images/social-preview.jpg" />
+  <meta property="og:description"
+    content="Join us on 16–18 January 2027 at Dream Garden Lawn, Gondia Road, Tiroda to celebrate the wedding of Dr. Ayushi &amp; Dr. Vivek." />
+  <meta property="og:image" content="https://vercel.com/viayu/vivayu" />
+  <meta property="og:image:secure_url" content="https://vercel.com/viayu/vivayu" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Dr. Ayushi weds Dr. Vivek Wedding Invitation (#Vivayu)" />
-  <meta itemprop="image" content="https://viayu.vercel.app/images/social-preview.jpg" />
+  <meta itemprop="image" content="https://vercel.com/viayu/vivayu" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Dr. Ayushi weds Dr. Vivek | Wedding Invitation (#Vivayu)" />
-  <meta name="twitter:description" content="Join us on 16–18 January 2027 at Dream Garden Lawn, Gondia Road, Tiroda to celebrate the wedding of Dr. Ayushi &amp; Dr. Vivek." />
+  <meta name="twitter:description"
+    content="Join us on 16–18 January 2027 at Dream Garden Lawn, Gondia Road, Tiroda to celebrate the wedding of Dr. Ayushi &amp; Dr. Vivek." />
   <meta name="twitter:image" content="https://viayu.vercel.app/images/social-preview.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cinzel:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cinzel:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
   <style>
@@ -63,7 +69,9 @@
       --font-sanskrit: 'Noto Serif Devanagari', serif;
     }
 
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
@@ -140,8 +148,15 @@
     }
 
     @keyframes startPulse {
-      0%, 100% { box-shadow: 0 0 22px rgba(246, 213, 107, 0.28), 0 10px 26px rgba(20, 8, 42, 0.45); }
-      50% { box-shadow: 0 0 36px rgba(246, 213, 107, 0.56), 0 12px 30px rgba(20, 8, 42, 0.55); }
+
+      0%,
+      100% {
+        box-shadow: 0 0 22px rgba(246, 213, 107, 0.28), 0 10px 26px rgba(20, 8, 42, 0.45);
+      }
+
+      50% {
+        box-shadow: 0 0 36px rgba(246, 213, 107, 0.56), 0 12px 30px rgba(20, 8, 42, 0.55);
+      }
     }
 
     img {
@@ -432,15 +447,19 @@
         transform: translate3d(0, 0, 0) rotate(-4deg) scale(0.92);
         opacity: 0;
       }
+
       8% {
         opacity: var(--lantern-opacity, 0.92);
       }
+
       45% {
         transform: translate3d(var(--drift-x, 28px), -55vh, 0) rotate(3deg) scale(1);
       }
+
       85% {
         opacity: var(--lantern-opacity, 0.88);
       }
+
       100% {
         transform: translate3d(calc(var(--drift-x, 28px) * -0.5), -122vh, 0) rotate(-3deg) scale(0.86);
         opacity: 0;
@@ -448,9 +467,17 @@
     }
 
     @keyframes flameFlicker {
-      0% { opacity: 0.82; }
-      50% { opacity: 1; }
-      100% { opacity: 0.88; }
+      0% {
+        opacity: 0.82;
+      }
+
+      50% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0.88;
+      }
     }
 
     /* ── SCROLL REVEAL ── */
@@ -465,10 +492,21 @@
       transform: translateY(0);
     }
 
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-    .reveal-delay-4 { transition-delay: 0.4s; }
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
 
     /* ══════════════════════════════════════════
        SECTION 1: HERO (Full-Viewport Sunset Beach)
@@ -522,8 +560,15 @@
     }
 
     @keyframes heroTitleFade {
-      from { opacity: 0; transform: translateY(18px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     .hero-name {
@@ -909,8 +954,13 @@
     }
 
     @keyframes sunburstSpin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     .sunburst-content {
@@ -1107,6 +1157,7 @@
       .couple-showcase-wrap {
         max-width: 340px;
       }
+
       .perspective-room-bg .wall-left,
       .perspective-room-bg .wall-right {
         width: 6%;
@@ -1294,8 +1345,13 @@
       transform: translateY(-50%) scale(1.08);
     }
 
-    .carousel-arrow.prev { left: 0; }
-    .carousel-arrow.next { right: 0; }
+    .carousel-arrow.prev {
+      left: 0;
+    }
+
+    .carousel-arrow.next {
+      right: 0;
+    }
 
     .carousel-dots {
       display: flex;
@@ -1400,8 +1456,15 @@
     }
 
     @keyframes pearlGlow {
-      0%, 100% { box-shadow: 0 8px 22px rgba(0, 24, 30, 0.42), 0 0 0 5px rgba(255, 255, 255, 0.12); }
-      50% { box-shadow: 0 8px 28px rgba(0, 24, 30, 0.5), 0 0 0 11px rgba(255, 255, 255, 0.22); }
+
+      0%,
+      100% {
+        box-shadow: 0 8px 22px rgba(0, 24, 30, 0.42), 0 0 0 5px rgba(255, 255, 255, 0.12);
+      }
+
+      50% {
+        box-shadow: 0 8px 28px rgba(0, 24, 30, 0.5), 0 0 0 11px rgba(255, 255, 255, 0.22);
+      }
     }
 
     /* ══════════════════════════════════════════
@@ -1934,7 +1997,8 @@
     /* ══════════════════════════════════════════
        COMPREHENSIVE MOBILE COMPATIBILITY
        ══════════════════════════════════════════ */
-    html, body {
+    html,
+    body {
       max-width: 100%;
       overflow-x: hidden;
     }
@@ -2039,8 +2103,13 @@
         background: rgba(6, 58, 68, 0.78);
       }
 
-      .carousel-arrow.prev { left: 16px; }
-      .carousel-arrow.next { right: 16px; }
+      .carousel-arrow.prev {
+        left: 16px;
+      }
+
+      .carousel-arrow.next {
+        right: 16px;
+      }
 
       .rsvp-seashell {
         width: min(338px, 92vw);
@@ -2088,11 +2157,13 @@
 
     /* Reduce motion preference */
     @media (prefers-reduced-motion: reduce) {
+
       .sky-lantern,
       .sunburst-svg,
       .seashell-pearl-btn {
         animation: none !important;
       }
+
       .reveal {
         opacity: 1 !important;
         transform: none !important;
@@ -2100,6 +2171,7 @@
     }
   </style>
 </head>
+
 <body class="locked">
 
   <!-- Background Wedding Music: replace audio.mp3 with your licensed "Aaj Sajeya" MP3 file -->
@@ -2135,7 +2207,8 @@
        1. HERO SECTION (Full-Viewport Sunset Beach)
        ══════════════════════════════════════════ -->
   <section id="hero" aria-label="Wedding hero invitation">
-    <img src="images/hero-beach.jpg" alt="Sunset beach wedding ceremony with royal purple floral aisle" class="hero-artwork" id="hero-artwork" />
+    <img src="images/hero-beach.jpg" alt="Sunset beach wedding ceremony with royal purple floral aisle"
+      class="hero-artwork" id="hero-artwork" />
     <div class="hero-vignette"></div>
     <div class="lantern-layer" id="hero-lanterns"></div>
 
@@ -2159,7 +2232,8 @@
       <img src="ganesha.webp" alt="Minimal white Lord Ganesha emblem" class="hero-ganesha-icon" />
       <p class="hero-elders-line">
         <span id="elders-prefix">With the heavenly blessings of</span>
-        <strong id="elders-blessings">Late Smt. Harkabai &amp; Late Shri Bhaiyalalji Katre<br />Late Smt. Kesharbai &amp; Late Shri Bhaiyalalji Rahangdale</strong>
+        <strong id="elders-blessings">Late Smt. Harkabai &amp; Late Shri Bhaiyalalji Katre<br />Late Smt. Kesharbai
+          &amp; Late Shri Bhaiyalalji Rahangdale</strong>
       </p>
     </div>
   </section>
@@ -2173,9 +2247,11 @@
 
     <div class="section-inner invite-container">
       <p class="invite-parents-top reveal" id="host-parents">Mrs. Manju &amp; Mr. Rajendraji Katre</p>
-      <p class="invite-address reveal" id="host-address">Subhash Ward, Tiroda, Dist. Gondia (MH) • Ancestral Village: Kawalewada</p>
+      <p class="invite-address reveal" id="host-address">Subhash Ward, Tiroda, Dist. Gondia (MH) • Ancestral Village:
+        Kawalewada</p>
       <h2 class="invite-word reveal reveal-delay-1" id="invite-word" style="margin-top:18px;">INVITE</h2>
-      <p class="invite-sub reveal reveal-delay-2" id="invite-sub">You to join us in the wedding celebrations of their daughter</p>
+      <p class="invite-sub reveal reveal-delay-2" id="invite-sub">You to join us in the wedding celebrations of their
+        daughter</p>
 
       <div class="invite-couple-stack reveal reveal-delay-2">
         <span class="person-name" id="invite-bride">Dr. Ayushi</span>
@@ -2189,7 +2265,8 @@
         <span class="invite-address" id="other-address">At Post Anjora, Teh. Amgaon, Dist. Gondia (MH)</span>
       </p>
 
-      <p class="invite-events-lead reveal reveal-delay-4" id="invite-events-lead">On the following auspicious ceremonies (शगुण के पल)</p>
+      <p class="invite-events-lead reveal reveal-delay-4" id="invite-events-lead">On the following auspicious ceremonies
+        (शगुण के पल)</p>
     </div>
   </section>
 
@@ -2215,20 +2292,29 @@
         </linearGradient>
         <g id="golden-oval-wreath">
           <!-- Outer braided palm/feather plume sweeps -->
-          <path d="M126 16 C70 10, 22 48, 18 112 C16 146, 30 166, 36 164 C30 130, 36 68, 86 38 C110 24, 134 24, 148 28 C142 20, 136 17, 126 16 Z" fill="url(#goldWreathGrad)" opacity="0.96"/>
-          <path d="M148 278 C202 284, 246 244, 250 182 C252 148, 240 128, 234 130 C238 164, 232 222, 184 254 C160 270, 138 272, 124 268 C130 275, 138 277, 148 278 Z" fill="url(#goldWreathGrad)" opacity="0.96"/>
+          <path
+            d="M126 16 C70 10, 22 48, 18 112 C16 146, 30 166, 36 164 C30 130, 36 68, 86 38 C110 24, 134 24, 148 28 C142 20, 136 17, 126 16 Z"
+            fill="url(#goldWreathGrad)" opacity="0.96" />
+          <path
+            d="M148 278 C202 284, 246 244, 250 182 C252 148, 240 128, 234 130 C238 164, 232 222, 184 254 C160 270, 138 272, 124 268 C130 275, 138 277, 148 278 Z"
+            fill="url(#goldWreathGrad)" opacity="0.96" />
           <!-- Layered golden woven ring texture -->
           <ellipse cx="134" cy="148" rx="101" ry="122" fill="none" stroke="#8f5f10" stroke-width="19" />
           <ellipse cx="134" cy="148" rx="101" ry="122" fill="none" stroke="url(#goldWreathGrad)" stroke-width="15" />
-          <ellipse cx="134" cy="148" rx="101" ry="122" fill="none" stroke="#fff0b3" stroke-width="12" stroke-dasharray="4 7" opacity="0.55" />
-          <ellipse cx="134" cy="148" rx="107" ry="128" fill="none" stroke="#b9811b" stroke-width="3" stroke-dasharray="9 6" opacity="0.7" />
+          <ellipse cx="134" cy="148" rx="101" ry="122" fill="none" stroke="#fff0b3" stroke-width="12"
+            stroke-dasharray="4 7" opacity="0.55" />
+          <ellipse cx="134" cy="148" rx="107" ry="128" fill="none" stroke="#b9811b" stroke-width="3"
+            stroke-dasharray="9 6" opacity="0.7" />
           <ellipse cx="134" cy="148" rx="95" ry="116" fill="none" stroke="#7d500b" stroke-width="2.5" opacity="0.7" />
           <!-- Top-left golden braided crest -->
-          <path d="M40 72 C52 38, 86 18, 122 18 C110 28, 92 40, 74 56 C58 70, 48 84, 40 94 Z" fill="url(#goldWreathGrad)" />
+          <path d="M40 72 C52 38, 86 18, 122 18 C110 28, 92 40, 74 56 C58 70, 48 84, 40 94 Z"
+            fill="url(#goldWreathGrad)" />
           <path d="M44 76 C56 44, 86 24, 118 22" fill="none" stroke="#8a5a0d" stroke-width="2" stroke-dasharray="3 5" />
           <!-- Bottom-right golden braided crest -->
-          <path d="M228 220 C216 254, 184 274, 146 276 C158 266, 176 254, 194 238 C210 224, 220 210, 228 198 Z" fill="url(#goldWreathGrad)" />
-          <path d="M224 216 C212 248, 182 268, 150 270" fill="none" stroke="#8a5a0d" stroke-width="2" stroke-dasharray="3 5" />
+          <path d="M228 220 C216 254, 184 274, 146 276 C158 266, 176 254, 194 238 C210 224, 220 210, 228 198 Z"
+            fill="url(#goldWreathGrad)" />
+          <path d="M224 216 C212 248, 182 268, 150 270" fill="none" stroke="#8a5a0d" stroke-width="2"
+            stroke-dasharray="3 5" />
         </g>
       </defs>
     </svg>
@@ -2240,7 +2326,8 @@
 
       <!-- Sunburst Map Emblem -->
       <div class="sunburst-route-wrap reveal">
-        <a id="main-map-link" href="https://maps.google.com/?q=Goa+India" target="_blank" rel="noopener noreferrer" class="sunburst-route-btn" aria-label="Open wedding venue map">
+        <a id="main-map-link" href="https://maps.google.com/?q=Goa+India" target="_blank" rel="noopener noreferrer"
+          class="sunburst-route-btn" aria-label="Open wedding venue map">
           <svg class="sunburst-svg" viewBox="0 0 320 320" aria-hidden="true">
             <polygon id="sunburst-polygon" fill="url(#goldSunGrad)" points="" />
           </svg>
@@ -2280,7 +2367,8 @@
           </div>
           <p class="portrait-role" id="couple-role">Together Forever</p>
           <h3 class="portrait-name" id="couple-card-names">Dr. Ayushi &amp; Dr. Vivek</h3>
-          <p class="portrait-bio" id="couple-bio">Two hearts, one beautiful journey — stepping into forever surrounded by the love and blessings of our families.</p>
+          <p class="portrait-bio" id="couple-bio">Two hearts, one beautiful journey — stepping into forever surrounded
+            by the love and blessings of our families.</p>
         </article>
       </div>
     </div>
@@ -2295,14 +2383,18 @@
     <div class="section-inner">
       <h2 class="message-heading reveal" id="message-heading">A message from the couple</h2>
       <p class="message-body reveal reveal-delay-1" id="couple-message-text">
-        We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by our family and friends has been deeply moving and has touched us both. We would like to take this opportunity to thank everyone most sincerely for their kindness and blessings. We cannot wait to celebrate with you!
+        We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest
+        days of our lives. The affection shown to us by our family and friends has been deeply moving and has touched us
+        both. We would like to take this opportunity to thank everyone most sincerely for their kindness and blessings.
+        We cannot wait to celebrate with you!
       </p>
       <p class="message-poem-hindi reveal reveal-delay-2" id="couple-poem-hindi">
         के परिणय बंधन पर विवाह मिलन है, दोन परिवारों का....<br />
         बंधन है संस्कारों का..... जन्मों तक साथ निभाने का....<br />
         लम्हा है खुशियाँ मनाने का.... हमें इंतजार है आपके आने का.....
       </p>
-      <p class="message-signature reveal reveal-delay-2" id="couple-message-sign">— Dr. Ayushi &amp; Dr. Vivek (#Vivayu)</p>
+      <p class="message-signature reveal reveal-delay-2" id="couple-message-sign">— Dr. Ayushi &amp; Dr. Vivek (#Vivayu)
+      </p>
 
       <!-- Responsive Photo Carousel -->
       <div class="carousel-shell reveal reveal-delay-2" aria-label="Couple photo gallery">
@@ -2336,7 +2428,9 @@
               </linearGradient>
             </defs>
             <!-- Upper scalloped shell -->
-            <path d="M190 12 C215 12, 232 24, 245 20 C272 18, 294 38, 304 54 C326 60, 344 84, 340 112 C354 134, 346 168, 326 186 C296 212, 244 226, 190 226 C136 226, 84 212, 54 186 C34 168, 26 134, 40 112 C36 84, 54 60, 76 54 C86 38, 108 18, 135 20 C148 24, 165 12, 190 12 Z" fill="url(#shellTopGrad)" stroke="#38b2bf" stroke-width="1.2" stroke-opacity="0.45" />
+            <path
+              d="M190 12 C215 12, 232 24, 245 20 C272 18, 294 38, 304 54 C326 60, 344 84, 340 112 C354 134, 346 168, 326 186 C296 212, 244 226, 190 226 C136 226, 84 212, 54 186 C34 168, 26 134, 40 112 C36 84, 54 60, 76 54 C86 38, 108 18, 135 20 C148 24, 165 12, 190 12 Z"
+              fill="url(#shellTopGrad)" stroke="#38b2bf" stroke-width="1.2" stroke-opacity="0.45" />
             <!-- Subtle vertical ribs -->
             <g stroke="#288d9a" stroke-width="1.1" stroke-opacity="0.34" fill="none">
               <path d="M190 220 L190 14" />
@@ -2348,7 +2442,9 @@
               <path d="M190 220 Q280 154 338 114" />
             </g>
             <!-- Lower open lip -->
-            <path d="M40 242 C82 222, 136 232, 190 232 C244 232, 298 222, 340 242 C324 274, 292 296, 250 302 C228 316, 152 316, 130 302 C88 296, 56 274, 40 242 Z" fill="url(#shellLipGrad)" stroke="#38b2bf" stroke-width="1.2" stroke-opacity="0.45" />
+            <path
+              d="M40 242 C82 222, 136 232, 190 232 C244 232, 298 222, 340 242 C324 274, 292 296, 250 302 C228 316, 152 316, 130 302 C88 296, 56 274, 40 242 Z"
+              fill="url(#shellLipGrad)" stroke="#38b2bf" stroke-width="1.2" stroke-opacity="0.45" />
             <g stroke="#288d9a" stroke-width="1" stroke-opacity="0.32" fill="none">
               <path d="M190 232 L190 310" />
               <path d="M160 232 L132 300" />
@@ -2379,14 +2475,16 @@
     <div class="section-inner">
       <h2 class="things-heading reveal" id="things-heading">Things to<br />know</h2>
       <p class="things-intro reveal reveal-delay-1" id="things-intro">
-        To help you feel at ease and enjoy every moment of the celebrations, we've gathered a few thoughtful details we'd love for you to know before the big day.
+        To help you feel at ease and enjoy every moment of the celebrations, we've gathered a few thoughtful details
+        we'd love for you to know before the big day.
       </p>
 
       <div class="things-grid">
         <div class="thing-item reveal">
           <div class="thing-icon"><i class="fa-solid fa-hashtag"></i></div>
           <h3 class="thing-title" id="label-hashtag">Hashtag</h3>
-          <p class="thing-desc" id="info-hashtag">While posting photos on social media, please use the hashtag #Vivayu</p>
+          <p class="thing-desc" id="info-hashtag">While posting photos on social media, please use the hashtag #Vivayu
+          </p>
         </div>
 
         <div class="thing-item reveal reveal-delay-1">
@@ -2434,7 +2532,8 @@
     <div class="section-inner">
       <h2 class="countdown-heading reveal" id="countdown-heading">The countdown begins</h2>
 
-      <div class="countdown-clock reveal reveal-delay-1" role="timer" aria-live="polite" aria-label="Time remaining until the wedding">
+      <div class="countdown-clock reveal reveal-delay-1" role="timer" aria-live="polite"
+        aria-label="Time remaining until the wedding">
         <div class="cd-unit">
           <span class="cd-num" id="cd-days">00</span>
           <span class="cd-label" id="cd-lbl-days">Days</span>
@@ -2464,7 +2563,8 @@
       </div>
 
       <p class="countdown-closing reveal reveal-delay-2" id="closing-line">
-        Our families eagerly await your gracious presence and blessings at Dream Garden Lawn, Gondia Road, Tiroda (Dist. Gondia).
+        Our families eagerly await your gracious presence and blessings at Dream Garden Lawn, Gondia Road, Tiroda (Dist.
+        Gondia).
       </p>
 
       <div class="footer-contacts reveal reveal-delay-2" id="footer-contacts">
@@ -2483,14 +2583,16 @@
   <!-- ══════════════════════════════════════════
        ADD TO CALENDAR MODAL
        ══════════════════════════════════════════ -->
-  <div class="calendar-modal-backdrop" id="calendar-modal" role="dialog" aria-modal="true" aria-labelledby="calendar-modal-title">
+  <div class="calendar-modal-backdrop" id="calendar-modal" role="dialog" aria-modal="true"
+    aria-labelledby="calendar-modal-title">
     <div class="calendar-modal">
       <button type="button" class="modal-close" id="close-calendar-btn" aria-label="Close calendar dialog">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
       <h3 id="calendar-modal-title">Save the Date</h3>
-      <p class="modal-sub" id="calendar-modal-sub">Add Dr. Ayushi &amp; Dr. Vivek's wedding celebrations to your calendar</p>
+      <p class="modal-sub" id="calendar-modal-sub">Add Dr. Ayushi &amp; Dr. Vivek's wedding celebrations to your
+        calendar</p>
 
       <div class="calendar-summary" id="calendar-summary">
         <strong>Monday, 18 January 2027 • 7:30 PM IST</strong><br />
@@ -2860,14 +2962,14 @@
       document.getElementById('btn-ics-cal').textContent = t.btnIcsCal;
 
       renderEvents(currentLang);
-      try { localStorage.setItem('vivayu_lang', currentLang); } catch (_) {}
+      try { localStorage.setItem('vivayu_lang', currentLang); } catch (_) { }
     }
 
     function hydrateConfig() {
       let savedLang = 'en';
       try {
         savedLang = localStorage.getItem('vivayu_lang') || 'en';
-      } catch (_) {}
+      } catch (_) { }
       applyLanguage(savedLang === 'hi' ? 'hi' : 'en');
 
       document.querySelectorAll('.lang-opt').forEach(btn => {
@@ -3145,7 +3247,7 @@
           p.then(() => {
             playing = true;
             sync();
-          }).catch(() => {});
+          }).catch(() => { });
         }
       }
 
@@ -3238,4 +3340,5 @@
     });
   </script>
 </body>
+
 </html>
