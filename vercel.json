@@ -1,5 +1,5 @@
-git commit -m "Ayushi and Vivek wedding invitation website"
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
@@ -27,6 +27,10 @@ git commit -m "Ayushi and Vivek wedding invitation website"
         {
           "key": "Content-Type",
           "value": "application/manifest+json"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
         }
       ]
     }
